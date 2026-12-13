@@ -3,12 +3,23 @@ import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
+import { SITE_URL } from '@/lib/site';
 import './globals.css';
 
+const DESCRIPTION =
+  'SethuCMS is an open-source, security-first content management system that works with the database you already have.';
+
 export const metadata: Metadata = {
-  title: 'SethuCMS',
-  description:
-    'SethuCMS is an open-source, security-first content management system that works with the database you already have.',
+  metadataBase: new URL(SITE_URL),
+  title: { default: 'SethuCMS', template: '%s' },
+  description: DESCRIPTION,
+  openGraph: {
+    type: 'website',
+    siteName: 'SethuCMS',
+    title: 'SethuCMS',
+    description: DESCRIPTION,
+  },
+  twitter: { card: 'summary', title: 'SethuCMS', description: DESCRIPTION },
 };
 
 export const viewport: Viewport = {

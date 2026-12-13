@@ -17,7 +17,7 @@ export async function Packages({ page = false }: { page?: boolean }) {
       )}
       <p className="sub">
         SethuCMS is published as small packages on npm, a free library of
-        JavaScript code. Pick the ones for your job and install them with one
+        JavaScript code, with clients for Python and Dart too. Pick the ones for your job and install them with one
         command. You can browse all of them on{' '}
         <a href={LINKS.npm}>the SethuCMS npm page</a>.
       </p>
@@ -45,6 +45,36 @@ export async function Packages({ page = false }: { page?: boolean }) {
           </div>
         </div>
       ))}
+      <div className="pkg-group">
+        <h2 className="group-title">Python</h2>
+        <p className="muted">Read and write content from a Python script or service.</p>
+        <div className="grid">
+          <div className="card">
+            <h3>
+              <a href={LINKS.pypi} rel="noopener">
+                sethucms
+              </a>
+            </h3>
+            <p>The Python client for the SethuCMS API, on PyPI. No dependencies.</p>
+            <code className="install">pip install sethucms</code>
+          </div>
+        </div>
+      </div>
+      <div className="pkg-group">
+        <h2 className="group-title">Flutter and Dart</h2>
+        <p className="muted">Read and write content from a mobile, web or desktop app.</p>
+        <div className="grid">
+          <div className="card">
+            <h3>
+              <a href={LINKS.pubDev} rel="noopener">
+                sethucms
+              </a>
+            </h3>
+            <p>The Dart and Flutter client for the SethuCMS API, on pub.dev.</p>
+            <code className="install">dart pub add sethucms</code>
+          </div>
+        </div>
+      </div>
     </section>
   );
 }

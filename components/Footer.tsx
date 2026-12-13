@@ -11,6 +11,8 @@ export function Footer() {
         <Link href="/packages">Packages</Link>
         <Link href="/demos">Demos</Link>
         <a href={LINKS.npm}>npm</a>
+        <a href={LINKS.pubDev}>pub.dev</a>
+        <a href={LINKS.pypi}>PyPI</a>
         <a href={LINKS.admin}>Admin</a>
       </nav>
     </footer>

@@ -8,6 +8,8 @@ export const LINKS = {
   /** The docs repository: used only for files that are not guides. */
   docs: 'https://github.com/SethuCMS/sethucms-docs',
   npm: 'https://www.npmjs.com/org/sethucms',
+  pubDev: 'https://pub.dev/packages/sethucms',
+  pypi: 'https://pypi.org/project/sethucms/',
   admin: 'https://sethucms-admin.vercel.app',
 } as const;
 
@@ -220,6 +222,7 @@ export const DOC_GROUPS: Array<{
       '34-put-it-on-your-website',
       '37-tutorial-move-from-sanity',
       '38-edit-these-docs-in-sethucms',
+      '39-tutorial-flutter-app',
     ],
   },
   {
@@ -288,6 +291,7 @@ export const DOCS_MENU: Array<{
   { slug: '34-put-it-on-your-website', label: 'Put it on your website', isNew: true },
   { slug: '37-tutorial-move-from-sanity', label: 'Tutorial: move from Sanity', isNew: true },
   { slug: '38-edit-these-docs-in-sethucms', label: 'Edit these docs in SethuCMS', isNew: true },
+  { slug: '39-tutorial-flutter-app', label: 'Tutorial: a Flutter app', isNew: true },
   { slug: '25-use-from-your-app', label: 'Use it from your app' },
   { slug: '30-workspaces', label: 'Projects and workspaces', isNew: true },
   { slug: '29-schema-as-code', label: 'Schema as code', isNew: true },

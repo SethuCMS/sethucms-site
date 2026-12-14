@@ -13,7 +13,7 @@ export function Header() {
         <Image src="/logo.svg" alt="" width={36} height={36} priority />
         sethucms
       </Link>
-      <nav className="links" aria-label="Main">
+      <nav className="links" aria-label="Main navigation">
         <Link href="/#how">How it works</Link>
         <Link href="/#new">What’s new</Link>
         <Link href="/#security">Security</Link>

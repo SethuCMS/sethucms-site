@@ -30,7 +30,7 @@ export const viewport: Viewport = {
 /** Every page shares the same top bar and footer. */
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" className="site-root">
       <body>
         <a className="skip" href="#main">
           Skip to content

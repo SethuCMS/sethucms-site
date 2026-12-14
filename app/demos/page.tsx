@@ -49,9 +49,17 @@ export default function DemosPage() {
       </p>
       <div className="demo-list">
         {DEMOS.map((demo) => (
-          <section key={demo.file} className="demo">
-            <h2 className="group-title">{demo.title}</h2>
-            <p className="muted">{demo.text}</p>
+          <section key={demo.file} className="demo demo-card">
+            <div className="demo-copy">
+              <span className="demo-label">Video walkthrough</span>
+              <h2 className="group-title">{demo.title}</h2>
+              <p className="muted">{demo.text}</p>
+              {demo.guide ? (
+                <p className="demo-guide">
+                  <Link href={demo.guide}>Read the written guide <span aria-hidden="true">↗</span></Link>
+                </p>
+              ) : null}
+            </div>
             <video
               controls
               preload="metadata"
@@ -59,11 +67,6 @@ export default function DemosPage() {
               src={`/demos/${demo.file}`}
               aria-label={demo.title}
             />
-            {demo.guide ? (
-              <p>
-                <Link href={demo.guide}>Read the written guide</Link>
-              </p>
-            ) : null}
           </section>
         ))}
       </div>

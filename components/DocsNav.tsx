@@ -9,7 +9,7 @@ export async function DocsNav({ current }: { current?: string }) {
   return (
     <nav className="docs-nav" aria-label="Guides">
       <Link href="/docs" className="docs-nav-all">
-        All docs
+        <span aria-hidden="true">←</span> All docs
       </Link>
       {groups.map((title) => {
         const items = docs.filter((doc) => doc.group === title);

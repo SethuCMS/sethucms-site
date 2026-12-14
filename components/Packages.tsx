@@ -8,8 +8,8 @@ import { getPackageGroups } from '@/lib/site-content';
 export async function Packages({ page = false }: { page?: boolean }) {
   const groups = await getPackageGroups();
   return (
-    <section>
-      <div className="kicker">Packages</div>
+    <section className="packages-section">
+      <div className="kicker">Packages / npm, PyPI and pub.dev</div>
       {page ? (
         <h1 className="page-title">Install only what you need.</h1>
       ) : (
@@ -27,7 +27,7 @@ export async function Packages({ page = false }: { page?: boolean }) {
           <p className="muted">{group.text}</p>
           <div className="grid">
             {group.packages.map((item) => (
-              <div key={item.name} className="card">
+              <div key={item.name} className="card package-card">
                 <h3>
                   <a
                     href={`https://www.npmjs.com/package/${item.name}`}
@@ -49,7 +49,7 @@ export async function Packages({ page = false }: { page?: boolean }) {
         <h2 className="group-title">Python</h2>
         <p className="muted">Read and write content from a Python script or service.</p>
         <div className="grid">
-          <div className="card">
+          <div className="card package-card">
             <h3>
               <a href={LINKS.pypi} rel="noopener">
                 sethucms
@@ -64,7 +64,7 @@ export async function Packages({ page = false }: { page?: boolean }) {
         <h2 className="group-title">Flutter and Dart</h2>
         <p className="muted">Read and write content from a mobile, web or desktop app.</p>
         <div className="grid">
-          <div className="card">
+          <div className="card package-card">
             <h3>
               <a href={LINKS.pubDev} rel="noopener">
                 sethucms

@@ -36,7 +36,7 @@ export function Hero() {
             Open the admin
           </a>
         </div>
-        <code className="install" style={{ marginTop: 22, maxWidth: 360 }}>
+        <code className="install hero-command">
           npm create sethucms@latest
         </code>
         <div className="facts">
@@ -54,7 +54,6 @@ export function Hero() {
         role="img"
         aria-label="Illustration of the admin panel"
       >
-        <div className="disc" />
         <div className="window">
           <div className="win-in">
             <div className="win-side">

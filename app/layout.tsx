@@ -35,8 +35,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <a className="skip" href="#main">
           Skip to content
         </a>
-        <div className="wrap">
-          <Header />
+        <div className="topbar">
+          <div className="wrap">
+            <Header />
+          </div>
         </div>
         <main id="main">{children}</main>
         <div className="wrap">

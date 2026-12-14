@@ -2,9 +2,18 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { DOCS_MENU, LINKS } from '@/lib/content';
 
+const NAV = [
+  { href: '/#how', label: 'How it works' },
+  { href: '/#new', label: 'What’s new' },
+  { href: '/#security', label: 'Security' },
+  { href: '/packages', label: 'Packages' },
+  { href: '/demos', label: 'Demos' },
+];
+
 /**
  * The top bar. The Docs item opens a menu on hover or keyboard focus, listing
- * the guides people look for first and the newest additions.
+ * the guides people look for first and the newest additions. On a narrow
+ * screen the same links sit behind a Menu button.
  */
 export function Header() {
   return (
@@ -14,11 +23,11 @@ export function Header() {
         sethucms
       </Link>
       <nav className="links" aria-label="Main">
-        <Link href="/#how">How it works</Link>
-        <Link href="/#new">What’s new</Link>
-        <Link href="/#security">Security</Link>
-        <Link href="/packages">Packages</Link>
-        <Link href="/demos">Demos</Link>
+        {NAV.map((item) => (
+          <Link key={item.href} href={item.href}>
+            {item.label}
+          </Link>
+        ))}
         <div className="menu">
           <Link href="/docs" aria-haspopup="true">
             Docs
@@ -43,6 +52,20 @@ export function Header() {
         <a className="btn btn-dark" href={LINKS.admin}>
           Open the admin
         </a>
+        <details className="mobile-menu">
+          <summary aria-label="Menu">
+            <span aria-hidden="true" />
+          </summary>
+          <nav aria-label="Main, small screen">
+            {NAV.map((item) => (
+              <Link key={item.href} href={item.href}>
+                {item.label}
+              </Link>
+            ))}
+            <Link href="/docs">Docs</Link>
+            <a href={LINKS.github}>GitHub</a>
+          </nav>
+        </details>
       </div>
     </header>
   );

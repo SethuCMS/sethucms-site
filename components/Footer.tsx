@@ -12,7 +12,7 @@ export function Footer() {
           sethucms
         </span>
         <p>Use the database you already have.</p>
-        <small>© SethuCMS. MIT licensed.</small>
+        <small>© 2026 SethuCMS. MIT licensed.</small>
       </div>
       <nav aria-label="Footer">
         <div>
@@ -31,6 +31,12 @@ export function Footer() {
           <h2>Project</h2>
           <a href={LINKS.github}>GitHub</a>
           <a href={LINKS.admin}>Admin</a>
+        </div>
+        <div>
+          <h2>Legal</h2>
+          <Link href="/open-source">Open source</Link>
+          <Link href="/terms">Terms of use</Link>
+          <Link href="/privacy">Privacy policy</Link>
         </div>
       </nav>
     </footer>

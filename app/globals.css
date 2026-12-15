@@ -238,3 +238,9 @@ nav.links a,.head-actions .btn{white-space:nowrap}
 .demo-guide a:hover span{transform:translate(2px,-2px)}
 @media (max-width:900px){.demo-card,.demo-card:nth-child(even){grid-template-columns:1fr;gap:18px;padding:18px;border-radius:22px}.demo-card:nth-child(even) .demo-copy,.demo-card:nth-child(even) video{grid-column:auto;grid-row:auto}}
 @media (prefers-reduced-motion:reduce){.demo-guide span{transition:none}}
+
+/* legal pages: a narrower, calmer reading column */
+.legal{margin-top:36px;max-width:44rem}
+.legal h2:first-child{margin-top:0}
+.legal pre{font-size:.78rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.page-title+.sub{margin-top:14px}

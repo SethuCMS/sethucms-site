@@ -5,7 +5,7 @@
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.55;-webkit-font-smoothing:antialiased}
 a{color:inherit}h1,h2,h3,p{margin:0}
 :focus-visible{outline:2px solid var(--coral);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+.wrap{max-width:1680px;margin:0 auto;padding:0 clamp(18px,4vw,72px)}
 .skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:99px}.skip:focus{top:12px}
 /* header */
 header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
@@ -93,7 +93,7 @@ th{font-size:.78rem;color:var(--soft);font-weight:600}
 .install{display:block;margin-top:6px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font-size:.8rem;overflow-x:auto;white-space:nowrap;user-select:all}
 
 /* pages other than home */
-.page{padding:36px 0 90px}
+.page{padding-top:36px;padding-bottom:90px}
 .page-title{font-size:clamp(2.2rem,4.4vw,3.8rem);letter-spacing:-.06em;line-height:1;font-weight:700;max-width:20ch}
 .group-title{font-size:1.5rem;letter-spacing:-.04em}
 .card-link{text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}
@@ -209,3 +209,23 @@ footer nav a:hover{color:var(--ink);text-decoration:underline;text-underline-off
 @media (max-width:560px){footer nav{gap:24px 40px}.copy-cmd{max-width:none}}
 nav.links a,.head-actions .btn{white-space:nowrap}
 @media (max-width:1180px){nav.links{gap:18px}.head-actions .btn{padding:10px 16px}}
+
+/* use wide screens: bigger type and a taller picture */
+@media (min-width:1500px){
+.hero{gap:72px;padding:56px 0 110px}
+.lede{max-width:38rem;font-size:1.3rem}
+.stage{min-height:600px}
+.win-in{min-height:380px}
+.docs-layout{grid-template-columns:280px minmax(0,1fr)}
+.prose{max-width:54rem}
+}
+
+/* demos: text beside the video on wide screens, video fills the width on small ones */
+.demo video{max-width:none}
+@media (min-width:1100px){
+.demo{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr);column-gap:48px;align-items:start}
+.demo>*:not(video){grid-column:1}
+.demo>video{grid-column:2;grid-row:1/span 5;margin-top:0}
+.demo .group-title{font-size:1.9rem}
+.demo-list{gap:72px}
+}

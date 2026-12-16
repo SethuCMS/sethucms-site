@@ -12,7 +12,7 @@ export const LINKS = {
   pypi: 'https://pypi.org/project/sethucms/',
   admin: 'https://sethucms-admin.vercel.app',
   /** Live status of the gateway, on its own address so it works during an outage. */
-  status: 'https://sethucms-status.vercel.app',
+  status: 'https://sethucms.vishwamai.com',
 } as const;
 
 /** A card in a grid; `lime` marks the highlighted one. */

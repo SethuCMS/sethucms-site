@@ -11,6 +11,8 @@ export const LINKS = {
   pubDev: 'https://pub.dev/packages/sethucms',
   pypi: 'https://pypi.org/project/sethucms/',
   admin: 'https://sethucms-admin.vercel.app',
+  /** Live status of the gateway, on its own address so it works during an outage. */
+  status: 'https://sethucms-status.vercel.app',
 } as const;
 
 /** A card in a grid; `lime` marks the highlighted one. */

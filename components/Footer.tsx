@@ -31,6 +31,7 @@ export function Footer() {
           <h2>Project</h2>
           <a href={LINKS.github}>GitHub</a>
           <a href={LINKS.admin}>Admin</a>
+          <a href={LINKS.status}>Status</a>
         </div>
         <div>
           <h2>Legal</h2>
